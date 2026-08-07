@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "products": "Produits",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Votre Partenaire de Confiance en Moulage par Injection Plastique",
+    "subtitle": "Beha Plastik fournit des solutions de fabrication plastique de haute qualité à l'industrie.",
+    "cta": "Découvrir Nos Produits",
+    "stats": [
+      { "value": "25+", "label": "Années d'Expérience" },
+      { "value": "500+", "label": "Variantes de Produits" },
+      { "value": "40+", "label": "Pays Desservis" },
+      { "value": "ISO 9001", "label": "Qualité Certifiée" }
+    ]
+  },
+  "about": {
+    "title": "À Propos de Nous",
+    "body": "Fortes de nombreuses années d'expérience, nos installations de production modernes fabriquent des pièces d'injection plastique selon les normes internationales."
+  },
+  "products": {
+    "title": "Nos Produits",
+    "viewAll": "Voir Tout"
+  },
+  "featuredProducts": {
+    "title": "Produits Phares",
+    "subtitle": "Des composants plastiques de précision, reconnus dans de nombreux secteurs.",
+    "viewAll": "Voir Tous les Produits",
+    "items": [
+      {
+        "name": "Composants Moulés par Injection",
+        "description": "Pièces de haute précision fabriquées selon des tolérances strictes pour l'automobile, l'électronique et l'industrie."
+      },
+      {
+        "name": "Solutions d'Emballage Personnalisées",
+        "description": "Emballages plastiques légers et durables, adaptés aux spécifications de votre produit et à votre image de marque."
+      },
+      {
+        "name": "Pièces Plastiques Industrielles",
+        "description": "Composants robustes et résistants aux produits chimiques, conçus pour les environnements industriels exigeants."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contactez-Nous",
+    "cta": "Envoyer le Message"
+  },
+  "footer": {
+    "rights": "Tous droits réservés."
+  }
+}

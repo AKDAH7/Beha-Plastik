@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Nosotros",
+    "products": "Productos",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "title": "Su Socio de Confianza en Moldeo por Inyección de Plástico",
+    "subtitle": "Beha Plastik ofrece soluciones de fabricación de plástico de alta calidad para la industria.",
+    "cta": "Explore Nuestros Productos",
+    "stats": [
+      { "value": "25+", "label": "Años de Experiencia" },
+      { "value": "500+", "label": "Variantes de Producto" },
+      { "value": "40+", "label": "Países Atendidos" },
+      { "value": "ISO 9001", "label": "Calidad Certificada" }
+    ]
+  },
+  "about": {
+    "title": "Sobre Nosotros",
+    "body": "Con años de experiencia, nuestras modernas instalaciones de producción fabrican piezas de inyección de plástico según estándares internacionales."
+  },
+  "products": {
+    "title": "Nuestros Productos",
+    "viewAll": "Ver Todos"
+  },
+  "featuredProducts": {
+    "title": "Productos Destacados",
+    "subtitle": "Componentes plásticos de precisión, confiables en múltiples industrias.",
+    "viewAll": "Ver Todos los Productos",
+    "items": [
+      {
+        "name": "Componentes Moldeados por Inyección",
+        "description": "Piezas de alta precisión fabricadas con tolerancias estrictas para aplicaciones automotrices, electrónicas e industriales."
+      },
+      {
+        "name": "Soluciones de Empaque Personalizadas",
+        "description": "Empaques plásticos duraderos y ligeros, adaptados a las especificaciones de su producto y necesidades de marca."
+      },
+      {
+        "name": "Piezas Plásticas Industriales",
+        "description": "Componentes resistentes a productos químicos, diseñados para entornos industriales exigentes."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Póngase en Contacto",
+    "cta": "Enviar Mensaje"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados."
+  }
+}

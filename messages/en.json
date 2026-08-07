@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Your Trusted Partner in Plastic Injection Molding",
+    "subtitle": "Beha Plastik delivers high-quality plastic manufacturing solutions to industry.",
+    "cta": "Explore Our Products",
+    "stats": [
+      { "value": "25+", "label": "Years of Experience" },
+      { "value": "500+", "label": "Product Variants" },
+      { "value": "40+", "label": "Countries Served" },
+      { "value": "ISO 9001", "label": "Certified Quality" }
+    ]
+  },
+  "about": {
+    "title": "About Us",
+    "body": "With years of experience, our modern production facilities manufacture plastic injection parts to international standards."
+  },
+  "products": {
+    "title": "Our Products",
+    "viewAll": "View All"
+  },
+  "featuredProducts": {
+    "title": "Featured Products",
+    "subtitle": "Precision-engineered plastic components trusted across industries.",
+    "viewAll": "View All Products",
+    "items": [
+      {
+        "name": "Injection Molded Components",
+        "description": "High-precision parts manufactured to tight tolerances for automotive, electronics, and industrial applications."
+      },
+      {
+        "name": "Custom Packaging Solutions",
+        "description": "Durable, lightweight plastic packaging tailored to your product specifications and branding needs."
+      },
+      {
+        "name": "Industrial Plastic Parts",
+        "description": "Rugged, chemical-resistant components engineered for demanding industrial environments."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "cta": "Send Message"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımızda",
+    "products": "Ürünler",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "title": "Plastik Enjeksiyonda Güvenilir Çözüm Ortağınız",
+    "subtitle": "Beha Plastik, yüksek kaliteli plastik üretim çözümleriyle sanayiye değer katıyor.",
+    "cta": "Ürünlerimizi Keşfedin",
+    "stats": [
+      { "value": "25+", "label": "Yıllık Deneyim" },
+      { "value": "500+", "label": "Ürün Çeşidi" },
+      { "value": "40+", "label": "Hizmet Verilen Ülke" },
+      { "value": "ISO 9001", "label": "Sertifikalı Kalite" }
+    ]
+  },
+  "about": {
+    "title": "Hakkımızda",
+    "body": "Yılların verdiği tecrübeyle, modern üretim tesislerimizde uluslararası standartlarda plastik enjeksiyon üretimi gerçekleştiriyoruz."
+  },
+  "products": {
+    "title": "Ürünlerimiz",
+    "viewAll": "Tümünü Gör"
+  },
+  "featuredProducts": {
+    "title": "Öne Çıkan Ürünler",
+    "subtitle": "Birçok sektörde güvenilen, hassasiyetle üretilmiş plastik bileşenler.",
+    "viewAll": "Tüm Ürünleri Gör",
+    "items": [
+      {
+        "name": "Enjeksiyon Kalıplı Bileşenler",
+        "description": "Otomotiv, elektronik ve endüstriyel uygulamalar için dar toleranslarda üretilen yüksek hassasiyetli parçalar."
+      },
+      {
+        "name": "Özel Ambalaj Çözümleri",
+        "description": "Ürün özelliklerinize ve marka ihtiyaçlarınıza göre tasarlanmış dayanıklı, hafif plastik ambalajlar."
+      },
+      {
+        "name": "Endüstriyel Plastik Parçalar",
+        "description": "Zorlu endüstriyel ortamlar için tasarlanmış sağlam, kimyasala dayanıklı bileşenler."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Bize Ulaşın",
+    "cta": "Mesaj Gönder"
+  },
+  "footer": {
+    "rights": "Tüm hakları saklıdır."
+  }
+}
