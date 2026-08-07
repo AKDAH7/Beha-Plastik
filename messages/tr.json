@@ -3,49 +3,256 @@
     "home": "Ana Sayfa",
     "about": "Hakkımızda",
     "products": "Ürünler",
-    "contact": "İletişim"
+    "contact": "İletişim",
+    "kurumsal": "Kurumsal",
+    "rawMaterial": "Ham Madde Kullanımı",
+    "media": "Medya",
+    "kurumsalItems": {
+      "missionVision": "Misyon ve Vizyon",
+      "certificates": "Sertifikalar",
+      "exportPoints": "İhracat Noktaları",
+      "qualityEnv": "Kalite ve Çevre Politikaları",
+      "workPolicy": "Çalışma Politikası",
+      "cookiePolicy": "Çerez Politikası",
+      "kvkk": "KVKK"
+    }
   },
   "hero": {
+    "badge": "ISO 9001 Sertifikalı Üretici",
     "title": "Plastik Enjeksiyonda Güvenilir Çözüm Ortağınız",
     "subtitle": "Beha Plastik, yüksek kaliteli plastik üretim çözümleriyle sanayiye değer katıyor.",
     "cta": "Ürünlerimizi Keşfedin",
+    "secondaryCta": "Daha Fazla Bilgi",
     "stats": [
-      { "value": "25+", "label": "Yıllık Deneyim" },
-      { "value": "500+", "label": "Ürün Çeşidi" },
-      { "value": "40+", "label": "Hizmet Verilen Ülke" },
-      { "value": "ISO 9001", "label": "Sertifikalı Kalite" }
+      {
+        "value": "25+",
+        "label": "Yıllık Deneyim"
+      },
+      {
+        "value": "500+",
+        "label": "Ürün Çeşidi"
+      },
+      {
+        "value": "40+",
+        "label": "Hizmet Verilen Ülke"
+      },
+      {
+        "value": "ISO 9001",
+        "label": "Sertifikalı Kalite"
+      }
     ]
   },
   "about": {
     "title": "Hakkımızda",
-    "body": "Yılların verdiği tecrübeyle, modern üretim tesislerimizde uluslararası standartlarda plastik enjeksiyon üretimi gerçekleştiriyoruz."
+    "body": "Beha Plastik, Ambalaj ve Geri Dönüşüm; Türkiye'nin önemli sanayi şehirlerinden biri olan Kayseri'de 2004 yılında kurulmuş olup, daha ilk yılında ambalaj sektöründe 60 ton/ay üretim kapasitesiyle faaliyetlerine başlamıştır.",
+    "paragraphs": [
+      "Türkiye'nin önemli sanayi şehirlerinden biri olan Kayseri'de 2004 yılında kurulmuş olup, daha ilk yılında ambalaj sektöründe 60 ton/ay üretim kapasitesiyle faaliyetlerine başlamıştır. Kurulduğu ilk günden itibaren ilkelerinden vazgeçmemiş sahip olduğu kalite, verim ve müşteri odaklı üretim anlayışını kurumsallaşmaya verdiği önemle birleştirerek bugün 900 ton/ay üretim kapasitesiyle sektöründe önemli bir marka konumuna gelmiştir.",
+      "Sektör ihtiyaçlarını en iyi şekilde karşılayabilmek ve piyasa taleplerine daha iyi cevap verebilmek adına ürün çeşitliliğini 2009 yılında geliştirmiş olup, baskılı veya baskısız olarak 10 cm'den 1000 cm'ye kadar ambalaj naylonunda çözümler üretebilmektedir. Ayrıca endüstriyel ürünler, palet örtüleri, shrink filmler, perforeli torbalar, streç filmler, çöp torbaları, sera örtüleri de zengin ürün gamını oluşturan önemli ürün gruplarıdır.",
+      "Çevre ve Orman Bakanlığı'ndan 2010 yılında aldığı \"Geri Dönüşüm ve TAT Lisans\" belgeleriyle 350 ton/ay kapasiteli geri dönüşüm tesisini de işletme bünyesine katmış olup, polietilen hurdalarının geri dönüşümünü sağlayarak marka adına \"Geri Dönüşüm\" ibaresini de eklemiştir.",
+      "Bugün 40 yıllık ticari ve sanayi tecrübesiyle doğaya ve çevreye karşı sorumluluklarını yerine getirebilen bir üretici olmanın yanı sıra ambalaj ve plastik sektöründeki istikrarlı büyümesini başarıyla devam ettirmektedir."
+    ]
+  },
+  "missionVision": {
+    "title": "Misyon ve Vizyon",
+    "missionTitle": "Misyon",
+    "missionBody": "Temiz ve sürdürülebilir çevre bilinciyle paydaşlarının beklentilerini bilen ve bu beklentileri en üst düzeyde karşılayabilen, \"Önce Müşteri\" odaklı bir yapıya sahip olmak.",
+    "visionTitle": "Vizyon",
+    "visionBody": "Sürekli gelişim odaklı yapısı ile müşteri memnuniyetini ön planda tutan ve gerçeğe taşıyan, Türkiye'de plastik sektöründe tercih ve takip edilen bir organizasyon yapısına sahip olmak."
+  },
+  "certificates": {
+    "title": "Sertifikalar",
+    "subtitle": "Akredite ulusal ve uluslararası kuruluşlarca verilen kalite ve uygunluk belgelerimiz.",
+    "viewCertificate": "Belgeyi Görüntüle"
+  },
+  "exportPoints": {
+    "title": "İhracat Noktaları",
+    "subtitle": "Ürünlerimizi dört kıtada 30'dan fazla ülkeye ihraç ediyoruz.",
+    "countries": {
+      "US": "ABD",
+      "GE": "Gürcistan",
+      "LY": "Libya",
+      "GH": "Gana",
+      "TG": "Togo",
+      "LV": "Letonya",
+      "BG": "Bulgaristan",
+      "DZ": "Cezayir",
+      "TN": "Tunus",
+      "EG": "Mısır",
+      "GR": "Yunanistan",
+      "RS": "Sırbistan",
+      "BE": "Belçika",
+      "DE": "Almanya",
+      "PL": "Polonya",
+      "VN": "Vietnam",
+      "ML": "Mali",
+      "MA": "Fas",
+      "CA": "Kanada",
+      "NG": "Nijerya",
+      "AZ": "Azerbaycan",
+      "MK": "Makedonya",
+      "IN": "Hindistan",
+      "HR": "Hırvatistan",
+      "HU": "Macaristan",
+      "CY": "Kıbrıs",
+      "XK": "Kosova",
+      "IE": "İrlanda",
+      "GB": "İngiltere",
+      "GT": "Guatemala",
+      "HT": "Haiti",
+      "BZ": "Belize",
+      "SN": "Senegal"
+    }
+  },
+  "qualityEnv": {
+    "title": "Kalite ve Çevre Politikaları",
+    "qualityTitle": "Kalite Politikamız",
+    "qualityParagraphs": [
+      "Kalite Politikamız olarak, tüm süreçlerde müşteri memnuniyetini en üst düzeyde tutmayı, ürün ve hizmet kalitesinde sürekli iyileştirmeyi, ve süreçleri yenilikçi yaklaşımlarla desteklemeyi amaçlıyoruz. Güvenilirlikten ödün vermeden, sektörün öncü ve tercih edilen kuruluşu olma yolunda kararlılıkla ilerliyoruz.",
+      "Sürekli gelişim ilkemiz doğrultusunda, çalışanlarımızın katılımını teşvik ederek, hem iç hem de dış paydaşlarımızın beklentilerini aşan çözümler sunmayı taahhüt ediyoruz. Ayrıca her adımımızı temiz ve sürdürülebilir bir çevre sağlama amacıyla atıyor, her zaman \"Önce Müşteri\" tutumunu koruyoruz."
+    ]
+  },
+  "workPolicy": {
+    "title": "Çalışma Politikası"
+  },
+  "cookiePolicy": {
+    "title": "Çerez Politikası"
+  },
+  "kvkk": {
+    "title": "KVKK",
+    "subtitle": "6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında aydınlatma metinleri ve formlar.",
+    "viewDocument": "Belgeyi Görüntüle"
+  },
+  "rawMaterial": {
+    "title": "Ham Madde Kullanımı",
+    "body": "İçerik yakında eklenecektir."
+  },
+  "media": {
+    "title": "Medya",
+    "body": "İçerik yakında eklenecektir."
   },
   "products": {
     "title": "Ürünlerimiz",
     "viewAll": "Tümünü Gör"
   },
+  "catalog": {
+    "title": "Ürünlerimiz",
+    "subtitle": "Hassas plastik üretim çözümlerimizin tamamını keşfedin.",
+    "searchPlaceholder": "Ürün ara...",
+    "searchAriaLabel": "Ürün ara",
+    "resultsCount": "{count, plural, =0 {Ürün bulunamadı} one {# ürün} other {# ürün}}",
+    "noResults": "Aramanızla eşleşen ürün bulunamadı. Farklı bir anahtar kelime veya kategori deneyin.",
+    "viewDetails": "Detayları Gör",
+    "categories": {
+      "all": "Tümü",
+      "films": "Filmler",
+      "bags": "Torbalar",
+      "stretch": "Streç Filmler"
+    },
+    "items": {
+      "shrink-films": {
+        "name": "Shrink Filmler",
+        "description": "Shrink Filmler; ısıl büzülme ile ürünlerinizin en ekonomik ve emniyetli bir şekilde ambalajlanmasını, ürünün şekli ve teknik özelliklerinin bozulmadan korunmasını, depolanmasını ve sevkiyatını sağlar. Flexo CMYK fotoğraf baskı tekniği ile 10-340 cm arası seramik anilox baskılı olarak üretilebilmektedir. Ayrıca 10-340 cm arası şeffaf, tek katlı, renkli, mikro delikli ve UV katkılı olarak shrink ürünler üretilebildiği gibi 7 metreye kadar da körüklü shrink naylon üretimi yapılabilmektedir. Ürünler rulo veya torba halinde sevk edilmektedir."
+      },
+      "perforated-bags": {
+        "name": "Perforeli Torbalar",
+        "description": "Ürünlerin paketleme esnasında rahat ve kolay kullanımını sağlayan bu torbalar, istenilen ebat ve özellikte baskılı veya baskısız olarak üretilmektedir."
+      },
+      "pallet-covers": {
+        "name": "Palet Örtüleri",
+        "description": "Palet Örtüsü; polietilen ham maddeden elde edilen ve kullanım alanına göre değişik ebat ve kalınlıklarda, rulo ya da torba şeklinde üretilmektedir. Talebe göre UV, anti-slip ve anti-statik katkı maddeleri eklenerek baskılı ve baskısız özel üretim yapılabilir. Ayrıca \"Dökme Palet Örtüsü\" ya da \"Perforeli Palet Örtüsü\" olarak da üretim yapılabilmektedir."
+      },
+      "trash-bags": {
+        "name": "Çöp Poşetleri",
+        "description": "Yeni nesil çöp torbaları, orijinal ve geri dönüşümlü hammaddelerden imal edildiği gibi tüm beklentileri karşılayabilecek ölçü ve kalınlıkta üretilebilmektedir. Standartların üstünde yüksek kalite ve esneme kabiliyeti ile artık çok daha sağlam ve dayanıklı olan çöp torbaları, her türlü atık toplama işleminde güvenle kullanılabilmektedir."
+      },
+      "stretch-manual": {
+        "name": "El Tipi Streç Filmler",
+        "description": "Ürünlerin sıcak, soğuk, yağış, toz ve kir gibi dış etkenlerden korunmasını sağladığı gibi nakliye ve depolama sırasında güvenli bir şekilde bir arada tutar. Dış yüzeyi parlak ve kaygan olduğu için toz ve kir tutmaz. Ayrıca saydam, hafif ve ekonomiktir; hava koşullarına karşı dayanıklıdır. Her türlü ürünün paketlenmesinde kullanılabilir. İstenilen ebat ve uzunlukta, standart ve UV katkılı olarak 17 ve 50 mikron kalınlıklarında üretilebilmektedir."
+      },
+      "stretch-machine": {
+        "name": "Makine Tipi Streç Filmler",
+        "description": "Makine Tipi Streç Filmler; daha dayanıklı ve yüksek esnekliğe sahip olup %300'e kadar gerdirilebilir. Bu sayede keskin köşelerde bile yırtılma olmadan rahat kullanım sağlar. Bir diğer önemli faydası ise düşük tüketim miktarı sayesinde firmaların maliyetlerini düşürmesine katkı sağlamasıdır."
+      },
+      "stretch-super": {
+        "name": "Super Power Streç Filmler",
+        "description": "Super Power Streç Filmler; el tipi streç filmlere göre daha dayanıklı ve yüksek esnekliğe sahip olup %600'e kadar gerdirilebilir. Bu sayede keskin köşelerde bile yırtılma olmadan rahat kullanım sağlar. Bir diğer önemli faydası ise düşük tüketim miktarı sayesinde firmaların maliyetlerini düşürmesine katkı sağlamasıdır."
+      },
+      "ffs-heavy-bags": {
+        "name": "FFS Ağır Hizmet Tipi Torbalar",
+        "description": "Yüksek hacimli otomatik paketleme hatları için tasarlanan form-doldur-kapat (FFS) torbalar, ağır sanayi ve tarım ürünleri için delinmeye ve yüke karşı üstün dayanım sunar."
+      },
+      "mulch-films": {
+        "name": "Malç Naylonları",
+        "description": "Yabani ot oluşumunu önleyen, toprak nemini koruyan ve sıcaklığı dengeleyen tarımsal malç naylonları, sera ve açık alan tarımında daha sağlıklı ürün verimini destekler."
+      },
+      "non-flammable-nylon": {
+        "name": "Yanmaz Naylon",
+        "description": "Yüksek yangın güvenliği gerektiren ortamlarda ürünlerin güvenli bir şekilde paketlenmesi, örtülmesi ve taşınması için formüle edilmiş alev geciktiricili naylon film."
+      },
+      "silage-films": {
+        "name": "Silaj Naylonları",
+        "description": "Silaj balyalarının sarılması ve korunması için üretilen yüksek mukavemetli tarımsal naylonlar; oksijen bariyeri sayesinde yemin depolama boyunca taze ve besin değeri yüksek kalmasını sağlar."
+      }
+    },
+    "specLabels": {
+      "width": "Genişlik",
+      "thickness": "Kalınlık",
+      "flexoPrinting": "Flekso Baskı",
+      "length": "Uzunluk",
+      "recycle": "Geri Dönüşüm",
+      "gusset": "Körük",
+      "microPerforated": "Mikro Delikli",
+      "colorAdditives": "Renk Katkıları",
+      "flexibility": "Esneklik"
+    }
+  },
   "featuredProducts": {
     "title": "Öne Çıkan Ürünler",
     "subtitle": "Birçok sektörde güvenilen, hassasiyetle üretilmiş plastik bileşenler.",
-    "viewAll": "Tüm Ürünleri Gör",
-    "items": [
-      {
-        "name": "Enjeksiyon Kalıplı Bileşenler",
-        "description": "Otomotiv, elektronik ve endüstriyel uygulamalar için dar toleranslarda üretilen yüksek hassasiyetli parçalar."
-      },
-      {
-        "name": "Özel Ambalaj Çözümleri",
-        "description": "Ürün özelliklerinize ve marka ihtiyaçlarınıza göre tasarlanmış dayanıklı, hafif plastik ambalajlar."
-      },
-      {
-        "name": "Endüstriyel Plastik Parçalar",
-        "description": "Zorlu endüstriyel ortamlar için tasarlanmış sağlam, kimyasala dayanıklı bileşenler."
-      }
-    ]
+    "viewAll": "Tüm Ürünleri Gör"
   },
   "contact": {
     "title": "Bize Ulaşın",
-    "cta": "Mesaj Gönder"
+    "subtitle": "Ürünlerimiz veya özel üretim talepleriniz hakkında bir sorunuz mu var? Bize mesaj gönderin, ekibimiz kısa sürede size dönüş yapsın.",
+    "form": {
+      "name": "Ad Soyad",
+      "namePlaceholder": "Ahmet Yılmaz",
+      "email": "E-posta",
+      "emailPlaceholder": "ahmet@sirket.com",
+      "company": "Şirket Adı",
+      "companyPlaceholder": "Şirketiniz Ltd. Şti.",
+      "phone": "Telefon",
+      "phonePlaceholder": "+90 555 123 45 67",
+      "message": "Mesaj",
+      "messagePlaceholder": "Projeniz hakkında bize bilgi verin...",
+      "submit": "Mesaj Gönder",
+      "submitting": "Gönderiliyor...",
+      "success": "Teşekkürler! Mesajınız başarıyla gönderildi. Kısa süre içinde size dönüş yapacağız.",
+      "error": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin.",
+      "errors": {
+        "name": "Lütfen adınızı girin.",
+        "email": "Lütfen geçerli bir e-posta adresi girin.",
+        "message": "Lütfen bir mesaj girin."
+      }
+    },
+    "info": {
+      "title": "İletişim Bilgileri",
+      "addressLabel": "Adres",
+      "address": "Organize Sanayi Bölgesi 2. Cadde No:40 Hacılar / Kayseri",
+      "phoneLabel": "Telefon",
+      "phone": "+90 352 321 31 06",
+      "phoneHref": "+903523213106",
+      "phone2": "+90 352 321 22 77",
+      "phone2Href": "+903523212277",
+      "emailLabel": "E-posta",
+      "email": "info@behaplastik.com",
+      "hoursLabel": "Çalışma Saatleri",
+      "hours": "Pazartesi – Cumartesi: 09:00 – 18:00"
+    },
+    "map": {
+      "title": "Bizi Bulun",
+      "placeholder": "Harita burada gösterilecek"
+    }
   },
   "footer": {
     "rights": "Tüm hakları saklıdır."

@@ -3,49 +3,260 @@
     "home": "Accueil",
     "about": "À propos",
     "products": "Produits",
-    "contact": "Contact"
+    "contact": "Contact",
+    "kurumsal": "Entreprise",
+    "rawMaterial": "Utilisation des Matières Premières",
+    "media": "Médias",
+    "kurumsalItems": {
+      "missionVision": "Mission et Vision",
+      "certificates": "Certificats",
+      "exportPoints": "Destinations d'Exportation",
+      "qualityEnv": "Politiques Qualité et Environnement",
+      "workPolicy": "Code d'Éthique Professionnelle",
+      "cookiePolicy": "Politique de Cookies",
+      "kvkk": "Divulgations KVKK"
+    }
   },
   "hero": {
+    "badge": "Fabricant Certifié ISO 9001",
     "title": "Votre Partenaire de Confiance en Moulage par Injection Plastique",
     "subtitle": "Beha Plastik fournit des solutions de fabrication plastique de haute qualité à l'industrie.",
     "cta": "Découvrir Nos Produits",
+    "secondaryCta": "En Savoir Plus",
     "stats": [
-      { "value": "25+", "label": "Années d'Expérience" },
-      { "value": "500+", "label": "Variantes de Produits" },
-      { "value": "40+", "label": "Pays Desservis" },
-      { "value": "ISO 9001", "label": "Qualité Certifiée" }
+      {
+        "value": "25+",
+        "label": "Années d'Expérience"
+      },
+      {
+        "value": "500+",
+        "label": "Variantes de Produits"
+      },
+      {
+        "value": "40+",
+        "label": "Pays Desservis"
+      },
+      {
+        "value": "ISO 9001",
+        "label": "Qualité Certifiée"
+      }
     ]
   },
   "about": {
     "title": "À Propos de Nous",
-    "body": "Fortes de nombreuses années d'expérience, nos installations de production modernes fabriquent des pièces d'injection plastique selon les normes internationales."
+    "body": "Beha Plastik a été fondée en 2004 à Kayseri, l'une des principales villes industrielles de Turquie, et a démarré ses activités dans le secteur de l'emballage avec une capacité de 60 tonnes par mois dès sa première année.",
+    "paragraphs": [
+      "Beha Plastik a été fondée en 2004 à Kayseri, l'une des principales villes industrielles de Turquie, et a démarré ses activités dans le secteur de l'emballage avec une capacité de production de 60 tonnes par mois dès sa première année. Fidèle aux principes qui ont présidé à sa création, et alliant une philosophie de production axée sur la qualité, l'efficacité et le client à un engagement fort en faveur de l'institutionnalisation, l'entreprise est aujourd'hui devenue une marque de référence de son secteur avec une capacité de production de 900 tonnes par mois.",
+      "Afin de mieux répondre aux besoins du secteur et à la demande du marché, nous avons élargi notre gamme de produits en 2009, et produisons désormais des solutions de films d'emballage imprimés ou non imprimés de 10 cm à 1000 cm. Notre riche portefeuille de produits comprend également des articles industriels tels que des housses de palettes, des films rétractables, des sacs perforés, des films étirables, des sacs poubelles et des bâches de serre.",
+      "Grâce aux certificats « Recyclage et Licence TAT » obtenus auprès du ministère de l'Environnement et des Forêts en 2010, nous avons intégré à nos activités une installation de recyclage d'une capacité de 350 tonnes par mois, permettant le recyclage des déchets de polyéthylène et ajoutant la mention « Recyclage » à notre marque.",
+      "Aujourd'hui, forts de 40 ans d'expérience commerciale et industrielle combinée, nous continuons à assumer nos responsabilités envers la nature et l'environnement en tant que fabricant, tout en poursuivant avec succès une croissance régulière dans le secteur de l'emballage et du plastique."
+    ]
+  },
+  "missionVision": {
+    "title": "Mission et Vision",
+    "missionTitle": "Mission",
+    "missionBody": "Devenir une organisation consciente des attentes de ses parties prenantes, avec une conscience environnementale propre et durable, capable de répondre à ces attentes au plus haut niveau grâce à une structure axée sur le « Client d'abord ».",
+    "visionTitle": "Vision",
+    "visionBody": "Devenir une organisation privilégiée et suivie dans le secteur plastique turc, dotée d'une structure orientée vers l'amélioration continue qui place la satisfaction client au premier plan et la concrétise."
+  },
+  "certificates": {
+    "title": "Certificats",
+    "subtitle": "Nos certificats de qualité et de conformité, délivrés par des organismes nationaux et internationaux accrédités.",
+    "viewCertificate": "Voir le Certificat"
+  },
+  "exportPoints": {
+    "title": "Destinations d'Exportation",
+    "subtitle": "Nous exportons nos produits vers plus de 30 pays répartis sur quatre continents.",
+    "countries": {
+      "US": "États-Unis",
+      "GE": "Géorgie",
+      "LY": "Libye",
+      "GH": "Ghana",
+      "TG": "Togo",
+      "LV": "Lettonie",
+      "BG": "Bulgarie",
+      "DZ": "Algérie",
+      "TN": "Tunisie",
+      "EG": "Égypte",
+      "GR": "Grèce",
+      "RS": "Serbie",
+      "BE": "Belgique",
+      "DE": "Allemagne",
+      "PL": "Pologne",
+      "VN": "Vietnam",
+      "ML": "Mali",
+      "MA": "Maroc",
+      "CA": "Canada",
+      "NG": "Nigéria",
+      "AZ": "Azerbaïdjan",
+      "MK": "Macédoine du Nord",
+      "IN": "Inde",
+      "HR": "Croatie",
+      "HU": "Hongrie",
+      "CY": "Chypre",
+      "XK": "Kosovo",
+      "IE": "Irlande",
+      "GB": "Royaume-Uni",
+      "GT": "Guatemala",
+      "HT": "Haïti",
+      "BZ": "Belize",
+      "SN": "Sénégal"
+    }
+  },
+  "qualityEnv": {
+    "title": "Politiques Qualité et Environnement",
+    "qualityTitle": "Politique Qualité",
+    "qualityParagraphs": [
+      "En tant que Politique Qualité, nous visons à maintenir le plus haut niveau de satisfaction client dans l'ensemble de nos processus, à améliorer continuellement la qualité de nos produits et services, et à soutenir ces processus par des approches innovantes. Nous sommes déterminés à devenir une organisation leader et préférée du secteur, sans compromettre la fiabilité.",
+      "Conformément à notre principe d'amélioration continue, nous nous engageons à proposer des solutions qui dépassent les attentes de nos parties prenantes internes et externes, en encourageant la participation de nos employés. De plus, nous prenons chaque mesure dans le but d'assurer un environnement propre et durable, tout en conservant toujours une attitude « Client d'abord »."
+    ],
+    "translationNote": "La Politique Environnementale ci-dessous est fournie en turc, la langue du document original."
+  },
+  "workPolicy": {
+    "title": "Code d'Éthique Professionnelle",
+    "translationNote": "Ce document est fourni en turc, langue de la politique originale."
+  },
+  "cookiePolicy": {
+    "title": "Politique de Cookies",
+    "translationNote": "Ce document est fourni en turc, langue de la politique originale."
+  },
+  "kvkk": {
+    "title": "Divulgations KVKK",
+    "subtitle": "Textes et formulaires d'information sur les données personnelles au titre de la loi turque sur la protection des données personnelles (KVKK).",
+    "translationNote": "Ces documents sont fournis en turc, langue des textes juridiques originaux.",
+    "viewDocument": "Voir le Document"
+  },
+  "rawMaterial": {
+    "title": "Utilisation des Matières Premières",
+    "body": "Contenu à venir prochainement."
+  },
+  "media": {
+    "title": "Médias",
+    "body": "Contenu à venir prochainement."
   },
   "products": {
     "title": "Nos Produits",
     "viewAll": "Voir Tout"
   },
+  "catalog": {
+    "title": "Nos Produits",
+    "subtitle": "Découvrez toute notre gamme de solutions de fabrication plastique de précision.",
+    "searchPlaceholder": "Rechercher un produit...",
+    "searchAriaLabel": "Rechercher un produit",
+    "resultsCount": "{count, plural, =0 {Aucun produit} one {# produit} other {# produits}}",
+    "noResults": "Aucun produit ne correspond à votre recherche. Essayez un autre mot-clé ou une autre catégorie.",
+    "viewDetails": "Voir les détails",
+    "categories": {
+      "all": "Tous",
+      "films": "Films",
+      "bags": "Sacs",
+      "stretch": "Films Étirables"
+    },
+    "items": {
+      "shrink-films": {
+        "name": "Films Rétractables",
+        "description": "Les films rétractables se contractent sous l'effet de la chaleur pour offrir une méthode d'emballage sûre et économique, garantissant que les spécifications et la forme du produit ne soient pas compromises pendant le stockage et le transport. Il est possible de réaliser des impressions anilox céramique de 10 cm à 340 cm grâce à la technique d'impression photo Flexo CMYK. Nous proposons des films rétractables de 10 cm à 340 cm en versions transparentes, monocouches, colorées, micro-perforées et renforcées d'additifs UV, ainsi que des films rétractables à soufflet jusqu'à 7 mètres. Les produits sont expédiés en rouleaux ou en sacs."
+      },
+      "perforated-bags": {
+        "name": "Sacs Perforés",
+        "description": "Disponibles avec ou sans impression, ces sacs offrent un moyen rapide et pratique d'emballer les produits dans la taille et les spécifications souhaitées."
+      },
+      "pallet-covers": {
+        "name": "Housses de Palettes",
+        "description": "Les housses de palettes sont fabriquées en polyéthylène et disponibles dans diverses dimensions et épaisseurs, fournies en rouleaux ou en sacs. Les housses imprimées et non imprimées peuvent être renforcées d'additifs anti-UV, antidérapants ou antistatiques. Nous proposons également des housses de palettes en vrac et des housses de palettes perforées."
+      },
+      "trash-bags": {
+        "name": "Sacs Poubelle",
+        "description": "Les sacs poubelle nouvelle génération sont fabriqués à partir de matières premières vierges et recyclées, dans une large gamme de tailles et d'épaisseurs répondant à tous les besoins. Grâce à une qualité et une élasticité supérieures aux standards, ces sacs plus solides et durables peuvent être utilisés en toute sécurité pour tout type de collecte de déchets."
+      },
+      "stretch-manual": {
+        "name": "Film Étirable Manuel",
+        "description": "Protège les produits de la chaleur, du froid, de la pluie, de la poussière et des salissures, tout en les maintenant solidement ensemble pendant le transport et le stockage. Sa surface extérieure brillante et lisse repousse la poussière et les salissures ; il est également transparent, léger, économique et résistant aux intempéries. Adapté à l'emballage de tous types de produits, il est fabriqué en épaisseurs de 17 et 50 microns, en version standard et avec additif UV, dans toute largeur et longueur requise."
+      },
+      "stretch-machine": {
+        "name": "Film Étirable Machine",
+        "description": "Plus résistant et doté d'une élasticité nettement supérieure, il peut être étiré jusqu'à 300%, permettant une utilisation confortable sans déchirure, même sur les angles vifs. Sa faible consommation de matière contribue également à réduire les coûts d'emballage des entreprises."
+      },
+      "stretch-super": {
+        "name": "Film Étirable Super Power",
+        "description": "Comparé au film étirable manuel, ce film est plus résistant et plus élastique, pouvant être étiré jusqu'à 600%. Il permet ainsi une utilisation confortable sans déchirure, même sur les angles vifs, et sa faible consommation de matière contribue à réduire les coûts globaux des entreprises."
+      },
+      "ffs-heavy-bags": {
+        "name": "Sacs FFS Grande Résistance",
+        "description": "Sacs de formage-remplissage-scellage conçus pour les lignes d'emballage automatique à haut volume, alliant résistance à la perforation et à la charge pour les produits industriels et agricoles lourds."
+      },
+      "mulch-films": {
+        "name": "Films de Paillage",
+        "description": "Films de paillage agricole qui limitent la croissance des mauvaises herbes, retiennent l'humidité du sol et régulent la température, favorisant des récoltes plus saines en culture sous serre et en plein champ."
+      },
+      "non-flammable-nylon": {
+        "name": "Nylon Ignifugé",
+        "description": "Film en nylon ignifugé conçu pour l'emballage, la couverture et le transport sécurisé de produits dans des environnements soumis à des exigences strictes de sécurité incendie."
+      },
+      "silage-films": {
+        "name": "Films d'Ensilage",
+        "description": "Films agricoles haute résistance pour l'enrobage et la conservation des balles d'ensilage, offrant une barrière à l'oxygène qui préserve la fraîcheur et la valeur nutritive du fourrage pendant tout le stockage."
+      }
+    },
+    "specLabels": {
+      "width": "Largeur",
+      "thickness": "Épaisseur",
+      "flexoPrinting": "Impression Flexo",
+      "length": "Longueur",
+      "recycle": "Recyclage",
+      "gusset": "Soufflet",
+      "microPerforated": "Micro-perforé",
+      "colorAdditives": "Additifs Colorés",
+      "flexibility": "Élasticité"
+    }
+  },
   "featuredProducts": {
     "title": "Produits Phares",
     "subtitle": "Des composants plastiques de précision, reconnus dans de nombreux secteurs.",
-    "viewAll": "Voir Tous les Produits",
-    "items": [
-      {
-        "name": "Composants Moulés par Injection",
-        "description": "Pièces de haute précision fabriquées selon des tolérances strictes pour l'automobile, l'électronique et l'industrie."
-      },
-      {
-        "name": "Solutions d'Emballage Personnalisées",
-        "description": "Emballages plastiques légers et durables, adaptés aux spécifications de votre produit et à votre image de marque."
-      },
-      {
-        "name": "Pièces Plastiques Industrielles",
-        "description": "Composants robustes et résistants aux produits chimiques, conçus pour les environnements industriels exigeants."
-      }
-    ]
+    "viewAll": "Voir Tous les Produits"
   },
   "contact": {
     "title": "Contactez-Nous",
-    "cta": "Envoyer le Message"
+    "subtitle": "Une question sur nos produits ou une demande de fabrication personnalisée ? Envoyez-nous un message et notre équipe vous répondra rapidement.",
+    "form": {
+      "name": "Nom Complet",
+      "namePlaceholder": "Jean Dupont",
+      "email": "E-mail",
+      "emailPlaceholder": "jean@entreprise.com",
+      "company": "Nom de l'Entreprise",
+      "companyPlaceholder": "Votre Entreprise SARL",
+      "phone": "Téléphone",
+      "phonePlaceholder": "+33 6 12 34 56 78",
+      "message": "Message",
+      "messagePlaceholder": "Parlez-nous de votre projet...",
+      "submit": "Envoyer le Message",
+      "submitting": "Envoi en cours...",
+      "success": "Merci ! Votre message a été envoyé avec succès. Nous vous répondrons sous peu.",
+      "error": "Une erreur s'est produite. Veuillez réessayer.",
+      "errors": {
+        "name": "Veuillez saisir votre nom.",
+        "email": "Veuillez saisir une adresse e-mail valide.",
+        "message": "Veuillez saisir un message."
+      }
+    },
+    "info": {
+      "title": "Coordonnées",
+      "addressLabel": "Adresse",
+      "address": "Organize Sanayi Bölgesi 2. Cadde No:40, Hacılar / Kayseri, Turquie",
+      "phoneLabel": "Téléphone",
+      "phone": "+90 352 321 31 06",
+      "phoneHref": "+903523213106",
+      "phone2": "+90 352 321 22 77",
+      "phone2Href": "+903523212277",
+      "emailLabel": "E-mail",
+      "email": "info@behaplastik.com",
+      "hoursLabel": "Horaires d'Ouverture",
+      "hours": "Lun – Sam : 09:00 – 18:00"
+    },
+    "map": {
+      "title": "Nous Trouver",
+      "placeholder": "La carte s'affichera ici"
+    }
   },
   "footer": {
     "rights": "Tous droits réservés."

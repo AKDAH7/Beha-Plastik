@@ -3,9 +3,10 @@ import { Geist, Geist_Mono, Noto_Sans_Arabic } from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { routing } from "@/i18n/routing";
+import { routing, type Locale } from "@/i18n/routing";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
+import { SITE_URL, OG_LOCALE, localizedAlternates } from "@/lib/seo";
 import "../globals.css";
 
 const geistSans = Geist({
@@ -36,17 +37,38 @@ export function generateStaticParams() {
 
 // Per-locale <title>/<meta description> for SEO — each locale gets its own
 // translated metadata rather than one hardcoded English pair for every page.
+// Child routes (about/products/contact) override title/description/alternates
+// via their own generateMetadata; everything else here (metadataBase,
+// title.template, openGraph defaults, robots) is inherited by all of them.
 export async function generateMetadata({
   params,
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { locale } = await params;
+  const { locale } = (await params) as { locale: Locale };
   const t = await getTranslations({ locale, namespace: "hero" });
 
   return {
-    title: `Beha Plastik — ${t("title")}`,
+    metadataBase: SITE_URL,
+    title: {
+      template: "%s | Beha Plastik",
+      default: `Beha Plastik — ${t("title")}`,
+    },
     description: t("subtitle"),
+    alternates: localizedAlternates(locale, "/"),
+    openGraph: {
+      siteName: "Beha Plastik",
+      locale: OG_LOCALE[locale],
+      type: "website",
+      images: ["/og-image.jpg"],
+    },
+    twitter: {
+      card: "summary_large_image",
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
   };
 }
 

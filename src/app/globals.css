@@ -10,6 +10,18 @@
   --font-sans: var(--font-sans);
   --font-mono: var(--font-geist-mono);
   --font-heading: var(--font-sans);
+  /* Brand tokens (Beha Plastik) — use these for one-off accents that
+     shouldn't shift with the primary/foreground semantic tokens, e.g.
+     `bg-brand-dark` for a fixed-dark industrial section regardless of
+     light/dark mode, or `text-brand-blue` for the watermark mark. */
+  --color-brand-blue: #5a8ba5;
+  --color-brand-ink: #333333;
+  --color-brand-dark: #1a1a1a;
+  --color-brand-light: #f9f9f9;
+  /* Softer alternative to --color-brand-dark for large scrims/overlays where
+     near-black reads as too heavy — same role (dark backdrop for white
+     text), lighter neutral charcoal instead. */
+  --color-brand-charcoal: #3a3d42;
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -50,24 +62,24 @@
 
 :root {
   --font-sans: var(--font-geist-sans), var(--font-noto-sans-arabic), sans-serif;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  --background: #f9f9f9;
+  --foreground: #333333;
+  --card: #ffffff;
+  --card-foreground: #333333;
+  --popover: #ffffff;
+  --popover-foreground: #333333;
+  --primary: #5a8ba5;
+  --primary-foreground: #ffffff;
+  --secondary: #eef1f3;
+  --secondary-foreground: #333333;
+  --muted: #eef1f3;
+  --muted-foreground: #6b6b6b;
+  --accent: #e4ecf1;
+  --accent-foreground: #33608a;
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+  --border: #e3e3e3;
+  --input: #e3e3e3;
+  --ring: color-mix(in oklch, var(--primary), transparent 30%);
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);
@@ -85,24 +97,24 @@
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
+  --background: #1a1a1a;
+  --foreground: #f9f9f9;
+  --card: #232323;
+  --card-foreground: #f9f9f9;
+  --popover: #232323;
+  --popover-foreground: #f9f9f9;
+  --primary: #6f9db4;
+  --primary-foreground: #1a1a1a;
+  --secondary: #2b2b2b;
+  --secondary-foreground: #f9f9f9;
+  --muted: #2b2b2b;
+  --muted-foreground: #a3a3a3;
+  --accent: #2a3a44;
+  --accent-foreground: #a9c7d6;
   --destructive: oklch(0.704 0.191 22.216);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
+  --ring: color-mix(in oklch, var(--primary), transparent 30%);
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);
@@ -127,5 +139,23 @@
   }
   html {
     @apply font-sans;
+  }
+  h1, h2, h3, h4, .font-heading {
+    @apply tracking-tight;
+  }
+}
+
+@layer components {
+  /* Frosted "plastic" panel — the translucent, soft-edged surface used for
+     overlays, badges and cards that sit on top of imagery or gradients. */
+  .plastic-panel {
+    @apply border border-white/15 bg-white/10 shadow-lg shadow-black/5 backdrop-blur-md dark:border-white/10 dark:bg-white/5;
+  }
+
+  /* Low-opacity oversized 'b' mark used as a background watermark. Size and
+     position with utility classes on the wrapper (e.g. `absolute -right-24
+     -bottom-24 size-[28rem]`); this class only sets the visual treatment. */
+  .brand-watermark {
+    @apply pointer-events-none select-none text-brand-blue opacity-[0.06] dark:opacity-[0.08];
   }
 }

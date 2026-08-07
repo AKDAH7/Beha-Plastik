@@ -3,49 +3,260 @@
     "home": "Home",
     "about": "About",
     "products": "Products",
-    "contact": "Contact"
+    "contact": "Contact",
+    "kurumsal": "Corporate",
+    "rawMaterial": "Raw Material Usage",
+    "media": "Media",
+    "kurumsalItems": {
+      "missionVision": "Mission & Vision",
+      "certificates": "Certificates",
+      "exportPoints": "Export Destinations",
+      "qualityEnv": "Quality & Environmental Policies",
+      "workPolicy": "Code of Business Ethics",
+      "cookiePolicy": "Cookie Policy",
+      "kvkk": "KVKK Disclosures"
+    }
   },
   "hero": {
+    "badge": "ISO 9001 Certified Manufacturer",
     "title": "Your Trusted Partner in Plastic Injection Molding",
     "subtitle": "Beha Plastik delivers high-quality plastic manufacturing solutions to industry.",
     "cta": "Explore Our Products",
+    "secondaryCta": "Learn More",
     "stats": [
-      { "value": "25+", "label": "Years of Experience" },
-      { "value": "500+", "label": "Product Variants" },
-      { "value": "40+", "label": "Countries Served" },
-      { "value": "ISO 9001", "label": "Certified Quality" }
+      {
+        "value": "25+",
+        "label": "Years of Experience"
+      },
+      {
+        "value": "500+",
+        "label": "Product Variants"
+      },
+      {
+        "value": "40+",
+        "label": "Countries Served"
+      },
+      {
+        "value": "ISO 9001",
+        "label": "Certified Quality"
+      }
     ]
   },
   "about": {
     "title": "About Us",
-    "body": "With years of experience, our modern production facilities manufacture plastic injection parts to international standards."
+    "body": "Beha Plastik was founded in 2004 in Kayseri, one of Turkey's major industrial cities, and began operations in the packaging sector with a production capacity of 60 tons per month in its very first year.",
+    "paragraphs": [
+      "Beha Plastik was founded in 2004 in Kayseri, one of Turkey's major industrial cities, and began operations in the packaging sector with a production capacity of 60 tons per month in its very first year. Never straying from the principles it was founded on, and combining its quality-, efficiency-, and customer-focused production philosophy with a strong commitment to institutionalization, the company has today grown into a leading brand in its sector with a production capacity of 900 tons per month.",
+      "To best meet the needs of the sector and respond more effectively to market demand, we expanded our product range in 2009, and now produce printed or unprinted packaging film solutions from 10 cm up to 1000 cm. Our rich product portfolio also includes industrial products such as pallet wraps, shrink films, perforated bags, stretch films, garbage bags, and greenhouse covers.",
+      "With the \"Recycling and TAT License\" certificates obtained from the Ministry of Environment and Forestry in 2010, we added a recycling facility with a capacity of 350 tons per month to our operations, enabling the recycling of polyethylene scrap and adding \"Recycling\" to our brand name.",
+      "Today, with 40 years of combined commercial and industrial experience, we continue to fulfill our responsibilities toward nature and the environment as a manufacturer, while successfully maintaining steady growth in the packaging and plastics industry."
+    ]
+  },
+  "missionVision": {
+    "title": "Mission & Vision",
+    "missionTitle": "Mission",
+    "missionBody": "Becoming an organization that is aware of the expectations of its stakeholders with a clean and sustainable environmental consciousness, and that can meet these expectations at the highest level with a \"Customer First\" focused structure.",
+    "visionTitle": "Vision",
+    "visionBody": "Becoming an organization that is preferred and followed in Turkey's plastics industry, with a continuous-improvement-oriented structure that puts customer satisfaction first and turns it into reality."
+  },
+  "certificates": {
+    "title": "Certificates",
+    "subtitle": "Our quality and compliance certificates, issued by accredited national and international bodies.",
+    "viewCertificate": "View Certificate"
+  },
+  "exportPoints": {
+    "title": "Export Destinations",
+    "subtitle": "We export our products to more than 30 countries across four continents.",
+    "countries": {
+      "US": "United States",
+      "GE": "Georgia",
+      "LY": "Libya",
+      "GH": "Ghana",
+      "TG": "Togo",
+      "LV": "Latvia",
+      "BG": "Bulgaria",
+      "DZ": "Algeria",
+      "TN": "Tunisia",
+      "EG": "Egypt",
+      "GR": "Greece",
+      "RS": "Serbia",
+      "BE": "Belgium",
+      "DE": "Germany",
+      "PL": "Poland",
+      "VN": "Vietnam",
+      "ML": "Mali",
+      "MA": "Morocco",
+      "CA": "Canada",
+      "NG": "Nigeria",
+      "AZ": "Azerbaijan",
+      "MK": "North Macedonia",
+      "IN": "India",
+      "HR": "Croatia",
+      "HU": "Hungary",
+      "CY": "Cyprus",
+      "XK": "Kosovo",
+      "IE": "Ireland",
+      "GB": "United Kingdom",
+      "GT": "Guatemala",
+      "HT": "Haiti",
+      "BZ": "Belize",
+      "SN": "Senegal"
+    }
+  },
+  "qualityEnv": {
+    "title": "Quality & Environmental Policies",
+    "qualityTitle": "Quality Policy",
+    "qualityParagraphs": [
+      "As our Quality Policy, we aim to maintain the highest level of customer satisfaction across all processes, continually improve product and service quality, and support these processes with innovative approaches. We are determined to advance as a leading and preferred organization in the industry, without compromising reliability.",
+      "In line with our principle of continuous improvement, we commit to providing solutions that exceed the expectations of both our internal and external stakeholders by encouraging the participation of our employees. Additionally, we take every step with the goal of ensuring a clean and sustainable environment, always maintaining a \"Customer First\" attitude."
+    ],
+    "translationNote": "The Environmental Policy below is provided in Turkish, the language of the original document."
+  },
+  "workPolicy": {
+    "title": "Code of Business Ethics",
+    "translationNote": "This document is provided in Turkish, the language of the original policy."
+  },
+  "cookiePolicy": {
+    "title": "Cookie Policy",
+    "translationNote": "This document is provided in Turkish, the language of the original policy."
+  },
+  "kvkk": {
+    "title": "KVKK Disclosures",
+    "subtitle": "Personal data disclosure texts and forms under Turkey's Law on the Protection of Personal Data (KVKK).",
+    "translationNote": "These documents are provided in Turkish, the language of the original legal texts.",
+    "viewDocument": "View Document"
+  },
+  "rawMaterial": {
+    "title": "Raw Material Usage",
+    "body": "Content coming soon."
+  },
+  "media": {
+    "title": "Media",
+    "body": "Content coming soon."
   },
   "products": {
     "title": "Our Products",
     "viewAll": "View All"
   },
+  "catalog": {
+    "title": "Our Products",
+    "subtitle": "Explore our full range of precision plastic manufacturing solutions.",
+    "searchPlaceholder": "Search products...",
+    "searchAriaLabel": "Search products",
+    "resultsCount": "{count, plural, =0 {No products} one {# product} other {# products}}",
+    "noResults": "No products match your search. Try a different keyword or category.",
+    "viewDetails": "View Details",
+    "categories": {
+      "all": "All",
+      "films": "Films",
+      "bags": "Bags",
+      "stretch": "Stretch Films"
+    },
+    "items": {
+      "shrink-films": {
+        "name": "Shrink Films",
+        "description": "Shrink Films contract under heat to provide a safe and cost-effective method of packaging for your product, ensuring that product specifications and form are not compromised in storage or transit. It is possible to produce ceramic anilox prints from 10cm to 340cm using the Flexo CMYK photo printing technique. We offer shrink films from 10cm to 340cm in transparent, single-layer, colored, micro-perforated and UV-additive-reinforced variants, as well as gusseted shrink films up to 7 meters. Products are shipped as rolls or bags."
+      },
+      "perforated-bags": {
+        "name": "Perforated Bags",
+        "description": "Available with or without printing, these bags offer a fast and convenient way to package products in the size and specification you need."
+      },
+      "pallet-covers": {
+        "name": "Pallet Covers",
+        "description": "Pallet covers are made from polyethylene and available in a variety of dimensions and thicknesses, supplied as rolls or bags. Printed and unprinted covers can be reinforced with UV-resistant, antislip or antistatic additives. We also offer bulk pallet covers and perforated pallet covers."
+      },
+      "trash-bags": {
+        "name": "Trash Bags",
+        "description": "New generation trash bags are manufactured using virgin-grade and recycled raw materials, in a wide range of sizes and thicknesses to meet every requirement. With above-standard quality and elasticity, these stronger, more durable bags can be used safely for all types of waste collection."
+      },
+      "stretch-manual": {
+        "name": "Manual Stretch Film",
+        "description": "Protects products from heat, cold, rain, dust and dirt while holding them securely together during transport and storage. Its glossy, smooth outer surface resists dust and dirt, and the film is transparent, lightweight, economical and weather-resistant. Suitable for packaging all kinds of products, it is produced in 17 and 50 micron thicknesses, in standard and UV-additive variants, in any size and length required."
+      },
+      "stretch-machine": {
+        "name": "Machine Stretch Film",
+        "description": "More durable and highly elastic, machine stretch film can be stretched up to 300%, allowing comfortable use without tearing even on sharp corners. Because less material is consumed per load, it also helps reduce companies' overall packaging costs."
+      },
+      "stretch-super": {
+        "name": "Super Power Stretch Film",
+        "description": "Compared to manual stretch film, Super Power Stretch Film is more durable and highly elastic, stretching up to 600%. This allows comfortable use without tearing even on sharp corners, and because less material is consumed, it helps reduce companies' overall costs."
+      },
+      "ffs-heavy-bags": {
+        "name": "FFS Heavy Duty Bags",
+        "description": "Form-fill-seal bags engineered for high-volume automatic packaging lines, combining puncture resistance and load strength for heavy industrial and agricultural products."
+      },
+      "mulch-films": {
+        "name": "Mulch Films",
+        "description": "Agricultural mulch films that suppress weed growth, retain soil moisture and regulate temperature, supporting healthier crop yields for greenhouse and open-field farming."
+      },
+      "non-flammable-nylon": {
+        "name": "Non-Flammable Nylon",
+        "description": "Flame-retardant nylon film formulated for the safe packaging, covering and transport of products in environments with strict fire-safety requirements."
+      },
+      "silage-films": {
+        "name": "Silage Films",
+        "description": "High-strength agricultural films for wrapping and preserving silage bales, providing an oxygen barrier that keeps forage fresh and nutrient-rich through storage."
+      }
+    },
+    "specLabels": {
+      "width": "Width",
+      "thickness": "Thickness",
+      "flexoPrinting": "Flexo Printing",
+      "length": "Length",
+      "recycle": "Recycle",
+      "gusset": "Gusset",
+      "microPerforated": "Micro Perforated",
+      "colorAdditives": "Color Additives",
+      "flexibility": "Flexibility"
+    }
+  },
   "featuredProducts": {
     "title": "Featured Products",
     "subtitle": "Precision-engineered plastic components trusted across industries.",
-    "viewAll": "View All Products",
-    "items": [
-      {
-        "name": "Injection Molded Components",
-        "description": "High-precision parts manufactured to tight tolerances for automotive, electronics, and industrial applications."
-      },
-      {
-        "name": "Custom Packaging Solutions",
-        "description": "Durable, lightweight plastic packaging tailored to your product specifications and branding needs."
-      },
-      {
-        "name": "Industrial Plastic Parts",
-        "description": "Rugged, chemical-resistant components engineered for demanding industrial environments."
-      }
-    ]
+    "viewAll": "View All Products"
   },
   "contact": {
     "title": "Get in Touch",
-    "cta": "Send Message"
+    "subtitle": "Have a question about our products or a custom manufacturing request? Send us a message and our team will respond shortly.",
+    "form": {
+      "name": "Full Name",
+      "namePlaceholder": "John Doe",
+      "email": "Email",
+      "emailPlaceholder": "john@company.com",
+      "company": "Company Name",
+      "companyPlaceholder": "Your Company Ltd.",
+      "phone": "Phone",
+      "phonePlaceholder": "+90 555 123 45 67",
+      "message": "Message",
+      "messagePlaceholder": "Tell us about your project...",
+      "submit": "Send Message",
+      "submitting": "Sending...",
+      "success": "Thank you! Your message has been sent successfully. We'll get back to you shortly.",
+      "error": "Something went wrong. Please try again.",
+      "errors": {
+        "name": "Please enter your name.",
+        "email": "Please enter a valid email address.",
+        "message": "Please enter a message."
+      }
+    },
+    "info": {
+      "title": "Contact Information",
+      "addressLabel": "Address",
+      "address": "Organize Sanayi Bölgesi 2. Cadde No:40, Hacılar / Kayseri, Türkiye",
+      "phoneLabel": "Phone",
+      "phone": "+90 352 321 31 06",
+      "phoneHref": "+903523213106",
+      "phone2": "+90 352 321 22 77",
+      "phone2Href": "+903523212277",
+      "emailLabel": "Email",
+      "email": "info@behaplastik.com",
+      "hoursLabel": "Working Hours",
+      "hours": "Mon – Sat: 09:00 – 18:00"
+    },
+    "map": {
+      "title": "Find Us",
+      "placeholder": "Map will be displayed here"
+    }
   },
   "footer": {
     "rights": "All rights reserved."
